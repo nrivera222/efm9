@@ -1,0 +1,22 @@
+{
+  "name": "portafolio-noemy",
+  "version": "1.0.0",
+  "description": "Portafolio Profesional - Noemy Rivera",
+  "author": "Noemy Rivera",
+  "private": true,
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nrivera222/efm9.git"
+  },
+  "keywords": [],
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/nrivera222/efm9/issues"
+  },
+  "homepage": "https://github.com/nrivera222/efm9#readme"
+}

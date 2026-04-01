@@ -4,94 +4,174 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Noemy Rivera | Fullstack Developer</title>
+  <meta name="description" content="Desarrolladora Fullstack especializada en crear aplicaciones web modernas y escalables.">
+  
   <link rel="stylesheet" href="styles.css">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <script src="script.js"></script>
+  <!-- Favicon (cámbialo por el tuyo) -->
+  <link rel="icon" href="https://via.placeholder.com/32x32/4f46e5/ffffff?text=NR" type="image/x-icon">
 </head>
 <body>
 
-  <header>
-    <nav class="navbar">
-      <div class="nav-content">
-        <h1 class="logo">Noemy Rivera</h1>
-        <ul class="nav-links">
-          <li><a href="#sobre-mi">Sobre mí</a></li>
-          <li><a href="#proyectos">Proyectos</a></li>
-          <li><a href="#contacto">Contacto</a></li>
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="logo">
+        <span class="logo-text">Noemy Rivera</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#home">Inicio</a></li>
+        <li><a href="#sobre-mi">Sobre mí</a></li>
+        <li><a href="#habilidades">Habilidades</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+      <a href="#contacto" class="nav-cta">Hablemos</a>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Disponible para nuevos proyectos
+      </div>
+      
+      <h1 class="hero-title">
+        Hola, soy <span class="highlight">Noemy Rivera</span>
+      </h1>
+      <h2 class="hero-subtitle">
+        Desarrolladora <span class="highlight">Fullstack</span>
+      </h2>
+      
+      <p class="hero-description">
+        Creo experiencias digitales excepcionales combinando estrategia, diseño y código.<br>
+        Especializada en aplicaciones web modernas con Node.js, PostgreSQL y React/Vue.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#proyectos" class="btn btn-primary">Ver mis proyectos</a>
+        <a href="#contacto" class="btn btn-secondary">Contáctame</a>
+      </div>
+
+      <div class="social-links">
+        <a href="https://github.com/nrivera2221" target="_blank"><i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/noemy-rivera-madrid-08086233/" target="_blank"><i class="fab fa-linkedin"></i></a>
+      </div>
+    </div>
+
+    <div class="hero-image">
+      <div class="profile-image">
+        <!-- Reemplaza con tu foto profesional -->
+        <img src="./public/foto.png" alt="Noemy Rivera">
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE MÍ -->
+  <section id="sobre-mi" class="section">
+    <div class="section-header">
+      <h2>Sobre mí</h2>
+    </div>
+    <div class="about-content">
+      <p>
+        Soy una desarrolladora fullstack con sólida experiencia en gestión de proyectos y un fuerte enfoque en la experiencia del usuario. 
+        Mi background en Project Management me permite entender las necesidades del negocio y traducirlas en soluciones técnicas eficientes.
+      </p>
+      <p>
+        Apasionada por construir productos digitales escalables, limpios y con excelente rendimiento. 
+        Actualmente me especializo en el stack <strong>JavaScript/TypeScript</strong> tanto en frontend como en backend.
+      </p>
+    </div>
+  </section>
+
+  <!-- HABILIDADES -->
+  <section id="habilidades" class="section skills-section">
+    <div class="section-header">
+      <h2>Habilidades Técnicas</h2>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-card">
+        <h4>Frontend</h4>
+        <ul>
+          <li>HTML5 • CSS3 • Tailwind</li>
+          <li>JavaScript • TypeScript</li>
+          <li>React • Vue.js</li>
         </ul>
       </div>
-    </nav>
-  </header>
-
-  <section class="hero">
-    <div class="hero-content">
-      <h2>Hola, soy Noemy 👋</h2>
-      <h1>Desarrolladora <span class="highlight">Fullstack</span></h1>
-      <p class="subtitle">
-        Gerente de Proyectos + Programadora Front-End & Fullstack.<br>
-        Creo aplicaciones web modernas, escalables y centradas en el usuario.
-      </p>
-      <div class="hero-buttons">
-        <a href="#proyectos" class="btn primary">Ver Proyectos</a>
-        <a href="https://www.linkedin.com/in/noemy-rivera-madrid-08086233/" target="_blank" class="btn secondary">
-          <i class="fab fa-linkedin"></i> LinkedIn
-        </a>
+      <div class="skill-card">
+        <h4>Backend</h4>
+        <ul>
+          <li>Node.js • Express</li>
+          <li>PostgreSQL • Sequelize</li>
+          <li>REST APIs</li>
+        </ul>
+      </div>
+      <div class="skill-card">
+        <h4>Herramientas</h4>
+        <ul>
+          <li>Git • GitHub</li>
+          <li>Docker básico</li>
+          <li>Figma • Notion</li>
+        </ul>
       </div>
     </div>
   </section>
 
-  <section id="sobre-mi" class="section">
-    <h2>Sobre mí</h2>
-    <div class="about-grid">
-      <p>
-        Soy una profesional multidisciplinaria con experiencia en Gestión de Proyectos, 
-        Diseño UX y Desarrollo Web. Actualmente me estoy especializando en <strong>Fullstack Development</strong>, 
-        con foco en JavaScript, Vue.js, React, Node.js y bases de datos relacionales.
-      </p>
-      <p>
-        Me motiva construir productos digitales que generen valor real y mejoren la experiencia de las personas.
-      </p>
+  <!-- PROYECTOS -->
+  <section id="proyectos" class="section projects-section">
+    <div class="section-header">
+      <h2>Proyectos Destacados</h2>
+      <p>Trabajos que representan mi evolución como desarrolladora</p>
     </div>
-  </section>
 
-  <section id="proyectos" class="section">
-    <h2>Proyectos Destacados</h2>
     <div class="projects-grid">
 
+      <!-- KanbanPro -->
       <div class="project-card">
         <div class="project-image">
-          <img src="https://via.placeholder.com/650x360/1e40af/ffffff?text=KanbanPro" alt="KanbanPro">
+          <img src="https://via.placeholder.com/650x400/1e3a8a/ffffff?text=KanbanPro" alt="KanbanPro">
         </div>
         <div class="project-info">
           <h3>KanbanPro</h3>
-          <p class="description">
-            Sistema completo de gestión de tareas estilo Trello. Incluye usuarios, tableros, listas y tarjetas con persistencia en PostgreSQL.
+          <p class="project-desc">
+            Aplicación fullstack estilo Trello para gestión de tareas con persistencia en PostgreSQL, autenticación y diseño moderno.
           </p>
           <div class="tech-stack">
-            <span>Node.js</span><span>Express</span><span>Sequelize</span><span>PostgreSQL</span><span>Handlebars</span>
+            <span>Node.js</span>
+            <span>Express</span>
+            <span>PostgreSQL</span>
+            <span>Handlebars</span>
           </div>
           <div class="project-links">
-            <a href="#" target="_blank" class="btn small">Ver Demo</a>
-            <a href="https://github.com/nrivera2221/kanbanpro" target="_blank" class="btn small">Ver Código</a>
+            <a href="#" class="btn btn-primary small">Ver Demo</a>
+            <a href="https://github.com/nrivera2221/kanbanpro" target="_blank" class="btn btn-secondary small">Ver Código</a>
           </div>
         </div>
       </div>
 
+      <!-- Buscador de Recetas -->
       <div class="project-card">
         <div class="project-image">
-          <img src="https://via.placeholder.com/650x360/166534/ffffff?text=Buscador+Recetas" alt="Buscador de Recetas">
+          <img src="https://via.placeholder.com/650x400/166534/ffffff?text=Recetas" alt="Buscador de Recetas">
         </div>
         <div class="project-info">
           <h3>Buscador de Recetas</h3>
-          <p class="description">
-            Aplicación que consume una API externa para buscar, filtrar y visualizar recetas de cocina de forma dinámica y responsive.
+          <p class="project-desc">
+            Aplicación que consume una API externa para buscar, filtrar y guardar recetas de cocina en tiempo real.
           </p>
           <div class="tech-stack">
-            <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Fetch API</span>
+            <span>JavaScript</span>
+            <span>Fetch API</span>
+            <span>CSS3</span>
+            <span>Responsive</span>
           </div>
           <div class="project-links">
-            <a href="#" target="_blank" class="btn small">Ver Demo</a>
-            <a href="URL_GITHUB_RECETAS" target="_blank" class="btn small">Ver Código</a>
+            <a href="#" class="btn btn-primary small">Ver Demo</a>
+            <a href="#" target="_blank" class="btn btn-secondary small">Ver Código</a>
           </div>
         </div>
       </div>
@@ -99,17 +179,100 @@
     </div>
   </section>
 
-  <footer id="contacto">
-    <div class="footer-content">
-      <p>© 2026 Noemy Rivera • Desarrolladora Fullstack</p>
-      <div class="social-links">
-        <a href="https://www.linkedin.com/in/noemy-rivera-madrid-08086233/" target="_blank"><i class="fab fa-linkedin"></i></a>
-        <a href="https://github.com/nrivera2221" target="_blank"><i class="fab fa-github"></i></a>
-        <a href="mailto:n.rivera2221@gmail.com"><i class="fas fa-envelope"></i></a>
-        <a href="https://discord.com/@mush0624"><i class="fab fa-discord"></i></a>
+  <!-- CONTACTO -->
+  <!-- CONTACTO + FORMULARIO -->
+<section id="contacto" class="section contact-section">
+  <div class="contact-container">
+    <div class="contact-info">
+      <h2>¡Hablemos!</h2>
+      <p>Estoy abierta a nuevas oportunidades, colaboraciones o simplemente charlar sobre tecnología.</p>
+      
+      <div class="contact-details">
+        <a href="mailto:n.rivera2221@gmail.com" class="contact-link">
+          <i class="fas fa-envelope"></i>
+          n.rivera2221@gmail.com
+        </a>
+        <a href="https://www.linkedin.com/in/noemy-rivera-madrid-08086233/" target="_blank" class="contact-link">
+          <i class="fab fa-linkedin"></i>
+          LinkedIn
+        </a>
       </div>
     </div>
-  </footer>
 
+    <!-- FORMULARIO DE CONTACTO -->
+    <div class="contact-form">
+      <form id="contactForm" action="#" method="POST">
+        <div class="form-group">
+          <label for="name">Nombre completo</label>
+          <input type="text" id="name" name="name" required placeholder="Tu nombre">
+        </div>
+        
+        <div class="form-group">
+          <label for="email">Correo electrónico</label>
+          <input type="email" id="email" name="email" required placeholder="tu@email.com">
+        </div>
+        
+        <div class="form-group">
+          <label for="subject">Asunto</label>
+          <input type="text" id="subject" name="subject" required placeholder="¿En qué puedo ayudarte?">
+        </div>
+        
+        <div class="form-group">
+          <label for="message">Mensaje</label>
+          <textarea id="message" name="message" rows="6" required placeholder="Cuéntame sobre tu proyecto o idea..."></textarea>
+        </div>
+        
+        <button type="submit" class="btn btn-primary submit-btn">
+          Enviar mensaje
+        </button>
+      </form>
+    </div>
+  </div>
+</section>
+
+  <!-- FOOTER ELABORADO -->
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <h3>Noemy Rivera</h3>
+        <p>Desarrolladora Fullstack</p>
+      </div>
+      
+      <div class="footer-social">
+        <h4>Sígueme en</h4>
+        <div class="social-icons">
+          <a href="https://github.com/nrivera2221" target="_blank" aria-label="GitHub">
+            <i class="fab fa-github"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/noemy-rivera-madrid-08086233/" target="_blank" aria-label="LinkedIn">
+            <i class="fab fa-linkedin"></i>
+          </a>
+          <a href="#" target="_blank" aria-label="Twitter/X">
+            <i class="fab fa-x-twitter"></i>
+          </a>
+          <a href="#" target="_blank" aria-label="Instagram">
+            <i class="fab fa-instagram"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="footer-links">
+        <a href="#home">Inicio</a>
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+      
+      <p class="copyright">
+        &copy; 2026 Noemy Rivera. Todos los derechos reservados.
+      </p>
+    </div>
+  </div>
+</footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
